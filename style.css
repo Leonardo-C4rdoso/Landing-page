@@ -1,0 +1,43 @@
+/* Seleciona todos os elementos da página */
+* {
+    margin: 0; /* Remove a margem padrão */
+    padding: 0; /* Remove o preenchimento padrão */
+    box-sizing: border-box; /* Inclui borda e padding no cálculo do tamanho */
+}
+/* Estiliza o corpo da página */
+body {
+    background-color: #003ead; /* Define a cor de fundo azul */
+}
+
+/* Estiliza a imagem dentro da div com classe 'imagem' */
+.imagem img{
+    width: 40vw; /* Largura da imagem em 40% da largura da janela */
+    height: 60vh; /* Altura da imagem em 60% da altura da janela */
+    margin-left: 60vh; /* Margem à esquerda de 60% da altura da janela */
+    display: flex; /* Define o display como flex (não afeta img diretamente) */
+    justify-content: center; /* Centraliza horizontalmente (não afeta img diretamente) */
+    align-items: center; /* Centraliza verticalmente (não afeta img diretamente) */
+}   
+
+/* Estiliza o título principal */
+h1 {
+    font-family: 'anton', 'Impact', 'Arial black', sans-serif; /* Define a família de fontes */
+    font-weight: bold; /* Deixa o texto em negrito */
+    color: #ffaa07; /* Define a cor do texto */
+    text-align: center; /* Centraliza o texto */
+    font-size: 40px; /* Define o tamanho da fonte */
+    margin-top: 5%; /* Espaço acima do título */
+}
+
+/* Estiliza o subtítulo */
+h2 {
+    font-family: Futura Extra Bold Oblique; /* Define a família de fontes */
+    font-weight: bold; /* Deixa o texto em negrito */
+    color: white; /* Define a cor do texto (sobrescrito abaixo) */
+    text-align: center; /* Centraliza o texto */
+    font-size: 30px; /* Define o tamanho da fonte */
+    margin-top: 7%; /* Espaço acima do subtítulo */
+    text-decoration: underline; /* Sublinha o texto */
+    color: #ffaa07; /* Sobrescreve a cor do texto para amarelo */
+    font-size: 30px; /* Sobrescreve o tamanho da fonte */
+}
